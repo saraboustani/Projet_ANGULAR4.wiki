@@ -9,7 +9,7 @@ Install for Ubuntu 16.04 LTS
 Lancer l'interface graphique Se mettre dans le dossier racine du projet Lancer la commande : $ Npm start
 
 Install for MacOS $sudo port install nodejs6
-              $sudo port install npm3
+                   $sudo port install npm3
 
 Install Windows
             Install jdk 
